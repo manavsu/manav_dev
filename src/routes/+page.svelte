@@ -22,10 +22,10 @@
 
 		<MainProject name="tournament checkin" url="https://fc.languidlabs.com">Check-in and weigh-in for wrestling tournaments. Ran a 400-wrestler tournament, replacing paper weigh-ins and hand-typed data with mobile entry. Exports to Trackwrestling. The link is a test instance; both keys are <code>password</code>.</MainProject>
 		<MainProject name="tournament tracker" url="https://tt.languidlabs.com">Predicts when a wrestler's next bout starts and when the tournament ends.</MainProject>
+		<MainProject name="wikitron" url="https://wikitron.languidlabs.com/">An infinitely growing AI generated wiki. Over 15,000 articles so far, written by Gemma 3 4B running on CPU.</MainProject>
 		<MainProject name="modworm" url="https://modworm.com">Modbus utilities: rain simulates servers, soil scans and reads them.</MainProject>
 		<MainProject name="tidepool finance" url="https://tidepoolfinance.com/">Tools for preparing for retirement. Runs on my home lab.</MainProject>
 		<MainProject name="pyai" url="https://github.com/manavsu/pyai">An AI agent that writes, runs and fixes code in a Jupyter notebook.</MainProject>
-		<MainProject name="wikitron" url="https://wikitron.languidlabs.com/">An infinitely growing AI generated wiki. Over 15,000 articles so far, written by Gemma 3 4B running on CPU.</MainProject>
 
 		<div class="flex flex-col gap-2 text-sm">
 			<SmallProject name="tanki" url="https://github.com/manavsu/tanki">Flashcards in the terminal</SmallProject>
