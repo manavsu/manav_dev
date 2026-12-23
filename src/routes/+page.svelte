@@ -1,4 +1,4 @@
-<div class="lg:w-3/7 mx-auto mt-16 flex w-full flex-col items-center gap-8 p-8 sm:w-2/3 md:w-1/2 xl:w-1/3 2xl:w-1/4">
+<div class="mx-auto mt-16 flex w-full max-w-xl flex-col items-center gap-8 p-8">
 	<!-- svelte-ignore a11y-missing-attribute -->
 	<img class="h-32 w-32 rounded-full object-cover" src="IMG_1580.jpeg" />
 
@@ -14,6 +14,16 @@
 
 	<div class=" flex w-full flex-col gap-6">
 		<h2 class="w-fit border-b-2 border-black font-mono text-2xl">Projects</h2>
+
+		<div>
+			<a class="font-bold" href="https://fc.languidlabs.com">Tournament Checkin</a>
+			<p>A check-in and weigh-in app for wrestling tournaments. Output exports to Trackwrestling. It drastically cut the time and effort of tournament check-in, weigh-in and bracket building compared to Trackwrestling. The link is a test instance; the admin key and worker key are both <code>password</code>.</p>
+		</div>
+
+		<div>
+			<a class="font-bold" href="https://tt.languidlabs.com">Tournament Tracker</a>
+			<p>Predicts when a wrestler's next bout will start and when the tournament will end. It's just extrapolation on a least squares regression line, but it's surprisingly accurate.</p>
+		</div>
 
 		<div>
 			<a class="font-bold" href="https://wikitron.languidlabs.com/">Wikitron</a>
