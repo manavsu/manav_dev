@@ -12,32 +12,12 @@
 		<p>Currently busy <a href="https://www.reddit.com/r/unixporn/">ricing</a> my desktop.</p>
 	</div>
 
-	<div class="flex w-full flex-col gap-6">
+	<div class=" flex w-full flex-col gap-6">
 		<h2 class="w-fit border-b-2 border-black font-mono text-2xl">Projects</h2>
 
 		<div>
 			<a class="font-bold" href="https://wikitron.languidlabs.com/">Wikitron</a>
 			<p>An infinitely growing AI generated Wiki.</p>
-		</div>
-
-		<div>
-			<a class="font-bold" href="https://github.com/manavsu/tanki">Tanki</a>
-			<p>A tui inspired by anki for practicing flashcards.</p>
-		</div>
-
-		<div>
-			<a class="font-bold" href="https://ski.manav.dev/">Super Chill Ski Club</a>
-			<p>A way to share skiing clips with friends. You can <a href="https://ski.manav.dev/sign_up">sign up</a> and post videos (you may need to log back in after sign up). Hosted on my home lab.</p>
-		</div>
-
-		<div>
-			<a class="font-bold" href="https://pithyurl.duckdns.org">pithy url</a>
-			<p>A URL shortener! Hosted on my home lab.</p>
-		</div>
-
-		<div>
-			<a class="font-bold" href="https://github.com/manavsu/pyai">pyai</a>
-			<p>An AI agent with access to a jupyter notebook. It can write and execute code, able to create scripts to analyze data. Most importantly it is able to receive feedback on errors with its code and iteratively fix them.</p>
 		</div>
 
 		<div>
@@ -51,6 +31,27 @@
 				<p><a href="https://github.com/Modworm/choco-modworm">choco-modworm</a> - repo containing choc scripts for downloading rain and soil.</p>
 			</div>
 		</div>
+
+		<div>
+			<a class="font-bold" href="https://github.com/manavsu/tanki">Tanki</a>
+			<p>A tui inspired by anki for practicing flashcards.</p>
+		</div>
+
+		<div>
+			<a class="font-bold" href="https://github.com/manavsu/super_chill_ski_club">Super Chill Ski Club</a>
+			<p>A way to share skiing clips with friends.</p>
+		</div>
+
+		<div>
+			<a class="font-bold" href="https://pithyurl.languidlabs.com">pithy url</a>
+			<p>A URL shortener! Hosted on my home lab.</p>
+		</div>
+
+		<div>
+			<a class="font-bold" href="https://github.com/manavsu/pyai">pyai</a>
+			<p>An AI agent with access to a jupyter notebook. It can write and execute code, able to create scripts to analyze data. Most importantly it is able to receive feedback on errors with its code and iteratively fix them.</p>
+		</div>
+
 
 		<div>
 			<a class="font-bold" href="https://tidepoolfinance.com/">tidepool finance</a>
@@ -68,7 +69,7 @@
 		</div>
 
 		<div>
-			<a class="font-bold" href="https://ncgrapplers.github.io/">ncgrapplers</a>
+			<a class="font-bold" href="https://ncgrapplers.com/">ncgrapplers</a>
 			<p>A site for a youth wrestling club I coach at. It was migrated to wordpress for easier maintainability.</p>
 		</div>
 
